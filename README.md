@@ -205,3 +205,9 @@ AIが自分のペットの性格や好みを学習し、コミュニケーショ
 - 開発環境の構築とデプロイに対する不安
 MVP機能の実装以上に手間取る可能性がある。
 行き当たりばったりではなく、情報収集をしたうえで取り組みたい。
+
+---
+
+## 画面遷移図
+
+https://www.figma.com/design/oyzrXiAyKHSc4ar21pCNgD/Bird-Memory?node-id=8-87&t=ThhKIHtcUPNiXIYW-0
